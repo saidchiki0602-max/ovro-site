@@ -23,3 +23,4 @@
 - Meta descriptions : toutes à 155 caractères maximum (10 raccourcies). Mentions légales : SASU.
 - H2 « Questions fréquentes » précisés par sujet sur 17 pages.
 - Contrôle automatique renforcé : mot-clé dans le H1, description ≤ 155, H2 FAQ avec sujet.
+- Réassurance : ligne légale en pied de page sur les 27 pages (Kaërt Groupe SASU, SIREN, RCS Rennes, adresse de contact), sans la commune.
