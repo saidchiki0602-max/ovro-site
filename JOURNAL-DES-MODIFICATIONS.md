@@ -24,3 +24,4 @@
 - H2 « Questions fréquentes » précisés par sujet sur 17 pages.
 - Contrôle automatique renforcé : mot-clé dans le H1, description ≤ 155, H2 FAQ avec sujet.
 - Réassurance : ligne légale en pied de page sur les 27 pages (Kaërt Groupe SASU, SIREN, RCS Rennes, adresse de contact), sans la commune.
+- 6 nouveaux guides sur des recherches mesurées dans Google Ads : DGD travaux (1 000 à 10 000 recherches par mois), PV de réception, OPR chantier, ordre de service, compte prorata, contrat de maîtrise d'œuvre (100 à 1 000 chacun). Sources ouvertes et lues le 15 décembre : code civil et CCAG Travaux 2021 (Légifrance), Cour de cassation (6 juillet 2023), ANIL, Service public, FFB pour le compte prorata. Chaque guide renvoie vers la page du logiciel concernée. Le site passe à 33 pages.
