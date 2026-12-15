@@ -13,3 +13,13 @@
 - Confidentialité mise à jour en conséquence.
 - Icônes pour Google et téléphones (favicon.ico, 48 px, apple-touch, 192, 512) et image de partage og.png (1200×630) avec balises og:image et twitter:card.
 - IndexNow : clé publiée et Bing prévenu automatiquement à chaque mise en ligne (GitHub Actions).
+
+## 15 décembre 2026 — https et mots-clés dans les H1
+- https actif sur ovro.fr, redirection http → https forcée ; plan du site lu par Google (27 pages).
+- Volumes relevés dans Google Ads (Keyword Planner) : « logiciel maîtrise d'œuvre » 100 à 1 000/mois (« logiciel maître d'œuvre » : rien), « attestation décennale » 100 à 1 000 (« contrôle assurance décennale » : rien), « situation de travaux », « levée des réserves », « pv de réception », « compte rendu de chantier », « suivi de chantier » 100 à 1 000, « dépassement devis travaux » 10 à 100.
+- H1 : le mot-clé de la page est maintenant dans le H1 de 10 pages (accueil, démarrage, fonctionnalités, devis, situations, réception, espace client, permis, assurances, guide des délais), le gain reste dans la phrase.
+- Page assurances recentrée sur « attestation décennale » (titre, H1, description).
+- Page démarrage : « logiciel de maîtrise d'œuvre » au lieu de « logiciel maître d'œuvre ».
+- Meta descriptions : toutes à 155 caractères maximum (10 raccourcies). Mentions légales : SASU.
+- H2 « Questions fréquentes » précisés par sujet sur 17 pages.
+- Contrôle automatique renforcé : mot-clé dans le H1, description ≤ 155, H2 FAQ avec sujet.
