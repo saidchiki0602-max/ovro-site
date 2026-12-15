@@ -1,5 +1,8 @@
 # Ōvro — journal des modifications du site
 
+## 15 décembre 2026 — titre de la page Fonctionnalités
+- Nouveau titre Google : « Fonctionnalités du logiciel de maîtrise d'œuvre | Ōvro » (avant : « Application de suivi de chantier : fonctionnalités »). Pourquoi : la page visait presque la même recherche que l'accueil, les deux se gênaient.
+
 ## 14 décembre 2026 — mise en ligne sur ovro.fr
 - MOEpilote devient Ōvro : 27 pages renommées, adresse ovro.fr, logo horizontal (icône Ō + nom), nouvelle icône d'onglet.
 - Vidéo de démo refilmée (Ovro_demo_40s.mp4).
