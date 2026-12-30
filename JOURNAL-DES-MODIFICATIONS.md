@@ -1,6 +1,8 @@
 # Ōvro — journal des modifications du site
 
 ## 30 décembre 2026 — contrôle qualité commun (82 critères)
+- Comptage des visites plus juste : une visite compte après un geste (doigt, souris, clavier) ou 5 secondes de page affichée, pour écarter une bonne partie des robots. Un appareil peut être exclu : adresse du site suivie de `#ne-pas-compter-partout` (tous les sites, l'un après l'autre), annulation par `#me-compter`. Les chiffres d'avant cette date ne sont pas comparables.
+- Page confidentialité : lien « ne pas compter mes visites », ouvert à tous les visiteurs.
 - Mesure des visites sans cookie, la même que sur les autres sites du groupe ; page confidentialité mise à jour. Pourquoi : savoir combien de personnes viennent, d'où, et sur quoi elles cliquent.
 - Nouveau dossier `controle/`, identique sur tous les sites du groupe. Les réglages du site sont dans `controle/reglages.json`.
 - Nouveaux grands titres (H1) clairs sur 12 pages, le gain passe dans la phrase du dessous ; 2 titres Google raccourcis ; bouton principal lisible en mode sombre ; page 404 créée ; 4 robots de plus autorisés nommément (ChatGPT, Bing, Apple) ; titres remis au bon niveau pour Google.
