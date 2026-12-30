@@ -1,0 +1,43 @@
+{
+  "_note": "Réglages du contrôle qualité pour CE site. Les autres fichiers du dossier controle/ sont identiques sur tous les sites.",
+  "commerceLocal": false,
+  "telephone": "",
+  "adresse": {},
+  "anciennesMarques": [
+    "MOEpilote"
+  ],
+  "redirections": {},
+  "site": "https://ovro.fr",
+  "nom": "Ōvro",
+  "marque": "Ōvro",
+  "dossier": ".",
+  "dossiersExclus": [
+    "app",
+    "video"
+  ],
+  "adressesSansBarre": true,
+  "liensAction": [
+    "demo",
+    "/demo"
+  ],
+  "pagesLegales": [
+    "404",
+    "mentions-legales",
+    "confidentialite"
+  ],
+  "pagesSansRecherche": [
+    "demo",
+    "entreprises"
+  ],
+  "domaineEmail": "",
+  "reassurance": [
+    [
+      "qui est derrière",
+      "fondateur|Saïd|Kaërt"
+    ],
+    [
+      "comment vous joindre",
+      "contact@|href=\"tel:|mailto:"
+    ]
+  ]
+}

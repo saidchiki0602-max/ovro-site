@@ -1,0 +1,20 @@
+name: Contrôle qualité
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-package-lock playwright-core@1.66.1 axe-core@4.14.1
+      - name: Contrôle des fichiers (82 critères)
+        run: node controle/fichiers.mjs
+      - name: Contrôle à l'écran
+        run: node controle/ecran.mjs
+      - name: Contrôle du site publié
+        if: github.ref == 'refs/heads/main'
+        run: sleep 90 && node controle/en-ligne.mjs
