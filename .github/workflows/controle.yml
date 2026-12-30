@@ -13,6 +13,8 @@ jobs:
       - run: npm install --no-save --no-package-lock playwright-core@1.66.1 axe-core@4.14.1
       - name: Contrôle des fichiers (82 critères)
         run: node controle/fichiers.mjs
+        env:
+          PUBLIC_SUPABASE_ANON: integree # la mesure est dans le code : sa présence est contrôlée
       - name: Contrôle à l'écran
         run: node controle/ecran.mjs
       - name: Contrôle du site publié

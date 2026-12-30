@@ -39,5 +39,6 @@
       "comment vous joindre",
       "contact@|href=\"tel:|mailto:"
     ]
-  ]
+  ],
+  "mesure": "mesure\\.js"
 }
